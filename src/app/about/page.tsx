@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { Skills } from "@/components/about/Skills";
 // import PhotoGallery from "@/app/components/PhotoGallery";
 // import OrbitalGrid from "./OrbitalGrid";
-// import { Experience } from "./Experience";
+import { Experience } from "@/components/Experience";
 import { getPageBySlug, getLifeUpdates, getData } from "@/lib/wp";
 import { Blocks, Package , Compass} from "lucide-react";
 
@@ -80,8 +80,7 @@ export default async function AboutPage() {
                     xperience
                   </span>
                 </div>
-                {/* <Experience experiences={expData} /> */}
-                Experience Section
+                <Experience experiences={expData} />
               </div>
             </div>
     
@@ -89,7 +88,6 @@ export default async function AboutPage() {
             <div className="lg:col-span-6 pt-5">
               <div className="mb-10">
                 <Skills acfData={acfData} />
-                Skills Section
               </div>
     
               <div className="lg:sticky lg:top-24">
